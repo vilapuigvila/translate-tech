@@ -1,7 +1,7 @@
 {
   "name": "translate-tech-en-ca",
   "displayName": "Translate Tech EN → CA",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Professional English-to-Catalan translation and terminology review for software engineering, architecture, and AI documentation.",
   "author": {
     "name": "vilapuigvila"
@@ -13,5 +13,6 @@
     "software-engineering",
     "artificial-intelligence"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }
