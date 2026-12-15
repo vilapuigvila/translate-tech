@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Professional English-to-Catalan translation and terminology review for software engineering, architecture, and AI documentation.",
   "author": {
-    "name": "Local"
+    "name": "vilapuigvila"
   },
   "keywords": [
     "translation",
@@ -12,5 +12,6 @@
     "technical-writing",
     "software-engineering",
     "artificial-intelligence"
-  ]
+  ],
+  "license": "MIT"
 }

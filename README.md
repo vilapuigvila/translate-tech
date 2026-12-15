@@ -9,6 +9,17 @@ A Claude Code plugin for high-quality English-to-Catalan technical translation i
 
 The plugin keeps terminology in `references/glossary.md`, separate from its instructions, so the glossary can grow without changing the translation workflow.
 
+## Install
+
+From GitHub:
+
+```
+/plugin marketplace add vilapuigvila/translate-tech
+/plugin install translate-tech-en-ca@translate-tech
+```
+
+Or, to try it locally: `/plugin marketplace add /path/to/translate-tech`.
+
 ## Translation modes
 
 Add one of the following to a translation request:

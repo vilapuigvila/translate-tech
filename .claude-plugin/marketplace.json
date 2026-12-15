@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "translate-tech",
+  "description": "Technical translation plugins for Claude Code",
+  "owner": {
+    "name": "vilapuigvila"
+  },
+  "plugins": [
+    {
+      "name": "translate-tech-en-ca",
+      "description": "Professional English-to-Catalan translation and terminology review for software engineering, architecture, and AI documentation.",
+      "source": "./"
+    }
+  ]
+}
