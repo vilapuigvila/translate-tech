@@ -1,0 +1,16 @@
+{
+  "name": "translate-tech-en-ca",
+  "displayName": "Translate Tech EN → CA",
+  "version": "1.0.0",
+  "description": "Professional English-to-Catalan translation and terminology review for software engineering, architecture, and AI documentation.",
+  "author": {
+    "name": "Local"
+  },
+  "keywords": [
+    "translation",
+    "catalan",
+    "technical-writing",
+    "software-engineering",
+    "artificial-intelligence"
+  ]
+}
