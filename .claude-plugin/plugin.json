@@ -1,14 +1,15 @@
 {
-  "name": "translate-tech-en-ca",
-  "displayName": "Translate Tech EN → CA",
-  "version": "1.0.1",
-  "description": "Professional English-to-Catalan translation and terminology review for software engineering, architecture, and AI documentation.",
+  "name": "translate-tech",
+  "displayName": "Translate Tech EN → CA / ES",
+  "version": "2.0.0",
+  "description": "Professional English-to-Catalan and English-to-Spanish translation and terminology review for software engineering, architecture, and AI documentation.",
   "author": {
     "name": "Pskmoons Alfy & Sons LTD"
   },
   "keywords": [
     "translation",
     "catalan",
+    "spanish",
     "technical-writing",
     "software-engineering",
     "artificial-intelligence"
