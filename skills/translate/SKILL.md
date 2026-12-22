@@ -3,7 +3,7 @@ name: translate
 description: Translate English technical documentation into accurate, natural Catalan (default) or Spain Spanish. Use for software engineering, architecture, programming, cloud, DevOps, and AI content, while preserving code and formatting.
 argument-hint: "[ca|es] [technical literal|natural|editorial] <English text>"
 allowed-tools: WebSearch WebFetch
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 effort: medium
 ---
 
